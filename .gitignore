@@ -1,0 +1,31 @@
+# IST356 Final Project — repository hygiene
+
+# Never commit credentials or local configuration.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter / OS / editor
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated outputs are kept in the repo on purpose: the dashboard has to open
+# straight away on a fresh clone. Only transient scratch files are ignored.
+scratch/
+scratch_*.json
+*.tmp

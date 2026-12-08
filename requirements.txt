@@ -1,0 +1,18 @@
+# IST356 final project — aircast
+# Verified against the course conda environment (Python 3.11 / pandas 3.0.5).
+# All three data sources are public and need no API key.
+
+pytest
+pandas>=2.2
+requests>=2.31
+rapidfuzz>=3.0
+streamlit>=1.56
+plotly>=6
+matplotlib
+seaborn
+folium
+streamlit-folium
+# Optional: enables the extra Parquet export. The pipeline runs fine without it.
+pyarrow>=14
+# Code style, same version the course uses.
+ruff==0.16.9

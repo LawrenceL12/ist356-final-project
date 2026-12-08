@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# history/ holds deliberately rough earlier attempts; it is evidence, not
+# production code, so the final version's style gate does not grade it.
+extend-exclude = ["history"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# charts.py must select the headless matplotlib backend before importing pyplot.
+"aircast/charts.py" = ["E402"]
