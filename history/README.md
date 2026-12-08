@@ -3,7 +3,7 @@
 The final code lives in `aircast/` and `app.py`. This folder is the work that
 led there: four preserved stages, each with its own mistakes written down.
 `DEVLOG.md` at the repo root is the chronological version. `git log --oneline`
-is a second, independent record of the same steps.
+records the same progression, with one commit per stage.
 
 | Stage | Where | What it did | What was wrong | What replaced it |
 | --- | --- | --- | --- | --- |
