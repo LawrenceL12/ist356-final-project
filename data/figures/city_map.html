@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_809d3c46d60a0abc9c1a4038cd79a175 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_809d3c46d60a0abc9c1a4038cd79a175" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_809d3c46d60a0abc9c1a4038cd79a175 = L.map(
+                "map_809d3c46d60a0abc9c1a4038cd79a175",
+                {
+                    center: [39.5, -98.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a9b3bb291794d3e9e9afcc2f73924b2e = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a9b3bb291794d3e9e9afcc2f73924b2e.addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+            var circle_marker_45aed983e6e72a645235f94575f67e65 = L.circleMarker(
+                [33.44838, -112.07404],
+                {"bubblingMouseEvents": true, "color": "#d97706", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d97706", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 37.5, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_0c3c54081690df95f9351c5953a90f3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_741c3d434906218c01ead0c0e74915ef = $(`<div id="html_741c3d434906218c01ead0c0e74915ef" style="width: 100.0%; height: 100.0%;"><b>Phoenix, Arizona</b><br>90 bad days (97.8%)<br>worst AQI 164<br>hottest 46.9 °C<br>main driver: heat</div>`)[0];
+                popup_0c3c54081690df95f9351c5953a90f3b.setContent(html_741c3d434906218c01ead0c0e74915ef);
+            
+        
+
+        circle_marker_45aed983e6e72a645235f94575f67e65.bindPopup(popup_0c3c54081690df95f9351c5953a90f3b)
+        ;
+
+        
+    
+    
+            circle_marker_45aed983e6e72a645235f94575f67e65.bindTooltip(
+                `<div>
+                     Phoenix, Arizona
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c264841ced4654fa9aa27b16f6a2a1ed = L.circleMarker(
+                [40.76078, -111.89105],
+                {"bubblingMouseEvents": true, "color": "#d97706", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d97706", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 30.849999999999998, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_e68230e41837c1dcbe69df361fda241e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bdc511ec586f6fdf85a4b6e06f72159 = $(`<div id="html_2bdc511ec586f6fdf85a4b6e06f72159" style="width: 100.0%; height: 100.0%;"><b>Salt Lake City, Utah</b><br>71 bad days (77.2%)<br>worst AQI 133<br>hottest 39.5 °C<br>main driver: heat</div>`)[0];
+                popup_e68230e41837c1dcbe69df361fda241e.setContent(html_2bdc511ec586f6fdf85a4b6e06f72159);
+            
+        
+
+        circle_marker_c264841ced4654fa9aa27b16f6a2a1ed.bindPopup(popup_e68230e41837c1dcbe69df361fda241e)
+        ;
+
+        
+    
+    
+            circle_marker_c264841ced4654fa9aa27b16f6a2a1ed.bindTooltip(
+                `<div>
+                     Salt Lake City, Utah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed95c2ba891931855c719107889e7c64 = L.circleMarker(
+                [39.73915, -104.9847],
+                {"bubblingMouseEvents": true, "color": "#b3312c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b3312c", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 28.049999999999997, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_a22d688c46efcc7c652431081b42e371 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98f5ec792d77e8798a2e81d04d237d39 = $(`<div id="html_98f5ec792d77e8798a2e81d04d237d39" style="width: 100.0%; height: 100.0%;"><b>Denver, Colorado</b><br>63 bad days (68.5%)<br>worst AQI 139<br>hottest 38.7 °C<br>main driver: both</div>`)[0];
+                popup_a22d688c46efcc7c652431081b42e371.setContent(html_98f5ec792d77e8798a2e81d04d237d39);
+            
+        
+
+        circle_marker_ed95c2ba891931855c719107889e7c64.bindPopup(popup_a22d688c46efcc7c652431081b42e371)
+        ;
+
+        
+    
+    
+            circle_marker_ed95c2ba891931855c719107889e7c64.bindTooltip(
+                `<div>
+                     Denver, Colorado
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_638c3ecf84e0846227af8542851dd08f = L.circleMarker(
+                [29.76328, -95.36327],
+                {"bubblingMouseEvents": true, "color": "#d97706", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d97706", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 27.7, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_5367a4c3cdf9a3e0e1b8f0bc3d3392e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d45b5d4f68302c796ec4fa421525491 = $(`<div id="html_7d45b5d4f68302c796ec4fa421525491" style="width: 100.0%; height: 100.0%;"><b>Houston, Texas</b><br>62 bad days (67.4%)<br>worst AQI 204<br>hottest 37.5 °C<br>main driver: heat</div>`)[0];
+                popup_5367a4c3cdf9a3e0e1b8f0bc3d3392e4.setContent(html_7d45b5d4f68302c796ec4fa421525491);
+            
+        
+
+        circle_marker_638c3ecf84e0846227af8542851dd08f.bindPopup(popup_5367a4c3cdf9a3e0e1b8f0bc3d3392e4)
+        ;
+
+        
+    
+    
+            circle_marker_638c3ecf84e0846227af8542851dd08f.bindTooltip(
+                `<div>
+                     Houston, Texas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0780ebc74cea52a1368a35841b1db300 = L.circleMarker(
+                [40.71427, -74.00597],
+                {"bubblingMouseEvents": true, "color": "#b3312c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b3312c", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 21.75, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_c8173a00f3e09908c91ce12fadb99a92 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f3c8ceccdaf157b7080363aaad6a8ec = $(`<div id="html_5f3c8ceccdaf157b7080363aaad6a8ec" style="width: 100.0%; height: 100.0%;"><b>New York, New York</b><br>45 bad days (48.9%)<br>worst AQI 203<br>hottest 40.4 °C<br>main driver: both</div>`)[0];
+                popup_c8173a00f3e09908c91ce12fadb99a92.setContent(html_5f3c8ceccdaf157b7080363aaad6a8ec);
+            
+        
+
+        circle_marker_0780ebc74cea52a1368a35841b1db300.bindPopup(popup_c8173a00f3e09908c91ce12fadb99a92)
+        ;
+
+        
+    
+    
+            circle_marker_0780ebc74cea52a1368a35841b1db300.bindTooltip(
+                `<div>
+                     New York, New York
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f328017918d5831510324c87860e9602 = L.circleMarker(
+                [41.85003, -87.65005],
+                {"bubblingMouseEvents": true, "color": "#8e5bb7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e5bb7", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.35, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_231b78090482c6e46201509bb495b2e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30caa90c151c23a216f61bc87fcdaebf = $(`<div id="html_30caa90c151c23a216f61bc87fcdaebf" style="width: 100.0%; height: 100.0%;"><b>Chicago, Illinois</b><br>41 bad days (44.6%)<br>worst AQI 164<br>hottest 35.6 °C<br>main driver: air</div>`)[0];
+                popup_231b78090482c6e46201509bb495b2e0.setContent(html_30caa90c151c23a216f61bc87fcdaebf);
+            
+        
+
+        circle_marker_f328017918d5831510324c87860e9602.bindPopup(popup_231b78090482c6e46201509bb495b2e0)
+        ;
+
+        
+    
+    
+            circle_marker_f328017918d5831510324c87860e9602.bindTooltip(
+                `<div>
+                     Chicago, Illinois
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ab1e1a2fc413edeb4ea3a9f93feb02e = L.circleMarker(
+                [34.05223, -118.24368],
+                {"bubblingMouseEvents": true, "color": "#d97706", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d97706", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.15, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_1e2fede5959bf385b5387ca1547c9b53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71049ff581bc122986aa35dad6a28058 = $(`<div id="html_71049ff581bc122986aa35dad6a28058" style="width: 100.0%; height: 100.0%;"><b>Los Angeles, California</b><br>29 bad days (31.5%)<br>worst AQI 123<br>hottest 38.8 °C<br>main driver: heat</div>`)[0];
+                popup_1e2fede5959bf385b5387ca1547c9b53.setContent(html_71049ff581bc122986aa35dad6a28058);
+            
+        
+
+        circle_marker_4ab1e1a2fc413edeb4ea3a9f93feb02e.bindPopup(popup_1e2fede5959bf385b5387ca1547c9b53)
+        ;
+
+        
+    
+    
+            circle_marker_4ab1e1a2fc413edeb4ea3a9f93feb02e.bindTooltip(
+                `<div>
+                     Los Angeles, California
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae7c24cf61a3c27d90268668bf0e54f9 = L.circleMarker(
+                [43.04812, -76.14742],
+                {"bubblingMouseEvents": true, "color": "#8e5bb7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e5bb7", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.6, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_aef9efc53f0acd263203002e94bdbb4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13be8b08bb1c767719fce4808413b8c3 = $(`<div id="html_13be8b08bb1c767719fce4808413b8c3" style="width: 100.0%; height: 100.0%;"><b>Syracuse, New York</b><br>16 bad days (17.4%)<br>worst AQI 147<br>hottest 34.1 °C<br>main driver: air</div>`)[0];
+                popup_aef9efc53f0acd263203002e94bdbb4f.setContent(html_13be8b08bb1c767719fce4808413b8c3);
+            
+        
+
+        circle_marker_ae7c24cf61a3c27d90268668bf0e54f9.bindPopup(popup_aef9efc53f0acd263203002e94bdbb4f)
+        ;
+
+        
+    
+    
+            circle_marker_ae7c24cf61a3c27d90268668bf0e54f9.bindTooltip(
+                `<div>
+                     Syracuse, New York
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f0e97afdf2d031cbc339b4fb84b0e9e3 = L.circleMarker(
+                [47.60621, -122.33207],
+                {"bubblingMouseEvents": true, "color": "#8e5bb7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e5bb7", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.05, "stroke": true, "weight": 3}
+            ).addTo(map_809d3c46d60a0abc9c1a4038cd79a175);
+        
+    
+        var popup_616f76398062f163b4652dbb92c80150 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ba2fcd05d6e87b7b1e3aceffb403251 = $(`<div id="html_9ba2fcd05d6e87b7b1e3aceffb403251" style="width: 100.0%; height: 100.0%;"><b>Seattle, Washington</b><br>3 bad days (3.3%)<br>worst AQI 122<br>hottest 33.2 °C<br>main driver: air</div>`)[0];
+                popup_616f76398062f163b4652dbb92c80150.setContent(html_9ba2fcd05d6e87b7b1e3aceffb403251);
+            
+        
+
+        circle_marker_f0e97afdf2d031cbc339b4fb84b0e9e3.bindPopup(popup_616f76398062f163b4652dbb92c80150)
+        ;
+
+        
+    
+    
+            circle_marker_f0e97afdf2d031cbc339b4fb84b0e9e3.bindTooltip(
+                `<div>
+                     Seattle, Washington
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

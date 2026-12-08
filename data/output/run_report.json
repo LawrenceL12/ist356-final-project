@@ -1,0 +1,57 @@
+{
+  "project": "aircast",
+  "generated_at_utc": "2026-12-08T04:21:11+00:00",
+  "date_window": {
+    "start": "2025-06-01",
+    "end": "2025-08-31",
+    "timezone": "local (auto)"
+  },
+  "cities": [
+    "Syracuse, New York",
+    "New York, New York",
+    "Los Angeles, California",
+    "Chicago, Illinois",
+    "Phoenix, Arizona",
+    "Denver, Colorado",
+    "Seattle, Washington",
+    "Houston, Texas",
+    "Salt Lake City, Utah"
+  ],
+  "source_urls": {
+    "geocoding": "https://geocoding-api.open-meteo.com/v1/search",
+    "weather": "https://archive-api.open-meteo.com/v1/archive",
+    "air_quality": "https://air-quality-api.open-meteo.com/v1/air-quality"
+  },
+  "acquisition": {
+    "mode": "cache-first",
+    "offline": true,
+    "live_requests": 0,
+    "cached_responses": 27
+  },
+  "row_counts": {
+    "daily_conditions": 828,
+    "city_summary": 9,
+    "monthly_matrix": 9,
+    "monthly_bad_days": 27,
+    "cities": 9,
+    "place_matches": 32,
+    "data_quality": 0,
+    "air_hourly": 19872
+  },
+  "validation": {
+    "expected_city_days": 828,
+    "actual_city_days": 828,
+    "cities": 9,
+    "complete_days": 828,
+    "partial_days": 0
+  },
+  "rules": {
+    "aqi_moderate": 50,
+    "aqi_sensitive": 100,
+    "aqi_unhealthy": 150,
+    "heat_warm_c": 30.0,
+    "heat_hot_c": 32.0,
+    "heat_extreme_c": 35.0
+  },
+  "sha256_daily_conditions_csv": "d4a141d3a11cce20aad9eee9970c08a1a1dd0b2cc43e2568f627ef7194289d42"
+}

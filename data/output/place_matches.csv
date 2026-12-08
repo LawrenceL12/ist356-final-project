@@ -1,0 +1,33 @@
+query,place_id,name,admin1,country,country_code,latitude,longitude,population,timezone,candidate_label,target_label,score,best_score,gap,needs_review,chosen
+Chicago,4887398,Chicago,Illinois,United States,US,41.85003,-87.65005,2664452.0,America/Chicago,"Chicago, Illinois","Chicago, Illinois",100.0,100.0,50.0,False,True
+Chicago,5176830,Willard,Ohio,United States,US,41.05311,-82.72629,6063.0,America/New_York,"Willard, Ohio","Chicago, Illinois",50.0,100.0,50.0,False,False
+Chicago,5590063,Craigmont,Idaho,United States,US,46.24128,-116.46709,493.0,America/Los_Angeles,"Craigmont, Idaho","Chicago, Illinois",45.2,100.0,50.0,False,False
+Denver,5419384,Denver,Colorado,United States,US,39.73915,-104.9847,729019.0,America/Denver,"Denver, Colorado","Denver, Colorado",100.0,100.0,38.9,False,True
+Denver,4463523,Denver,North Carolina,United States,US,35.53125,-81.0298,2309.0,America/New_York,"Denver, North Carolina","Denver, Colorado",61.1,100.0,38.9,False,False
+Denver,4853799,Denver,Iowa,United States,US,42.67137,-92.3374,1835.0,America/Chicago,"Denver, Iowa","Denver, Colorado",46.2,100.0,38.9,False,False
+Denver,4919636,Denver,Indiana,United States,US,40.86615,-86.07749,469.0,America/Indiana/Indianapolis,"Denver, Indiana","Denver, Colorado",41.4,100.0,38.9,False,False
+Denver,5186794,Denver,Pennsylvania,United States,US,40.23315,-76.13717,3875.0,America/New_York,"Denver, Pennsylvania","Denver, Colorado",35.3,100.0,38.9,False,False
+Houston,4699066,Houston,Texas,United States,US,29.76328,-95.36327,2314157.0,America/Chicago,"Houston, Texas","Houston, Texas",100.0,100.0,37.9,False,True
+Houston,4391354,Houston,Missouri,United States,US,37.32616,-91.95599,2082.0,America/Chicago,"Houston, Missouri","Houston, Texas",62.1,100.0,37.9,False,False
+Houston,5194369,Houston,Pennsylvania,United States,US,40.24646,-80.21145,1266.0,America/New_York,"Houston, Pennsylvania","Houston, Texas",60.6,100.0,37.9,False,False
+Houston,4430529,Houston,Mississippi,United States,US,33.89845,-88.99923,3544.0,America/Chicago,"Houston, Mississippi","Houston, Texas",56.2,100.0,37.9,False,False
+Houston,5864312,Houston,Alaska,United States,US,61.63028,-149.81805,2206.0,America/Anchorage,"Houston, Alaska","Houston, Texas",51.9,100.0,37.9,False,False
+Los Angeles,5368361,Los Angeles,California,United States,US,34.05223,-118.24368,3820914.0,America/Los_Angeles,"Los Angeles, California","Los Angeles, California",100.0,100.0,100.0,False,True
+New York City,5128581,New York,New York,United States,US,40.71427,-74.00597,8804190.0,America/New_York,"New York, New York","New York, New York",100.0,100.0,100.0,False,True
+Phoenix,5308655,Phoenix,Arizona,United States,US,33.44838,-112.07404,1650070.0,America/Phoenix,"Phoenix, Arizona","Phoenix, Arizona",100.0,100.0,24.1,False,True
+Phoenix,5745656,Phoenix,Oregon,United States,US,42.27541,-122.81809,4553.0,America/Los_Angeles,"Phoenix, Oregon","Phoenix, Arizona",75.9,100.0,24.1,False,False
+Phoenix,4365339,Phoenix,Maryland,United States,US,39.51649,-76.61608,0.0,America/New_York,"Phoenix, Maryland","Phoenix, Arizona",71.0,100.0,24.1,False,False
+Phoenix,4905873,Phoenix,Illinois,United States,US,41.61115,-87.63477,1958.0,America/Chicago,"Phoenix, Illinois","Phoenix, Arizona",64.5,100.0,24.1,False,False
+Phoenix,5131135,Phoenix,New York,United States,US,43.23118,-76.30076,2311.0,America/New_York,"Phoenix, New York","Phoenix, Arizona",58.1,100.0,24.1,False,False
+Salt Lake City,5780993,Salt Lake City,Utah,United States,US,40.76078,-111.89105,215548.0,America/Denver,"Salt Lake City, Utah","Salt Lake City, Utah",100.0,100.0,9.5,True,True
+Salt Lake City,5781000,Salt Lake City KOA,Utah,United States,US,40.77161,-111.92994,0.0,America/Denver,"Salt Lake City KOA, Utah","Salt Lake City, Utah",90.5,100.0,9.5,True,False
+Salt Lake City,5780998,Salt Lake City Heliport,Utah,United States,US,40.78161,-111.95911,0.0,America/Denver,"Salt Lake City Heliport, Utah","Salt Lake City, Utah",80.9,100.0,9.5,True,False
+Salt Lake City,5780999,Salt Lake City International Airport,Utah,United States,US,40.78688,-111.98203,0.0,America/Denver,"Salt Lake City International Airport, Utah","Salt Lake City, Utah",63.3,100.0,9.5,True,False
+Seattle,5809844,Seattle,Washington,United States,US,47.60621,-122.33207,780995.0,America/Los_Angeles,"Seattle, Washington","Seattle, Washington",100.0,100.0,12.2,False,True
+Seattle,7176034,Seattle Hill,Washington,United States,US,47.87977,-122.16407,0.0,America/Los_Angeles,"Seattle Hill, Washington","Seattle, Washington",87.8,100.0,12.2,False,False
+Seattle,5809885,Seattle Heights,Washington,United States,US,47.81037,-122.32402,0.0,America/Los_Angeles,"Seattle Heights, Washington","Seattle, Washington",81.8,100.0,12.2,False,False
+Seattle,7262346,Seattle Hill-Silver Firs,Washington,United States,US,47.85595,-122.15838,0.0,America/Los_Angeles,"Seattle Hill-Silver Firs, Washington","Seattle, Washington",67.9,100.0,12.2,False,False
+Syracuse,5140405,Syracuse,New York,United States,US,43.04812,-76.14742,144142.0,America/New_York,"Syracuse, New York","Syracuse, New York",100.0,100.0,37.5,False,True
+Syracuse,5446613,Syracuse,Kansas,United States,US,37.98071,-101.7543,1663.0,America/Denver,"Syracuse, Kansas","Syracuse, New York",62.5,100.0,37.5,False,False
+Syracuse,4927042,Syracuse,Indiana,United States,US,41.42783,-85.75249,2877.0,America/Indiana/Indianapolis,"Syracuse, Indiana","Syracuse, New York",60.6,100.0,37.5,False,False
+Syracuse,5782391,Syracuse,Utah,United States,US,41.08939,-112.06467,27395.0,America/Denver,"Syracuse, Utah","Syracuse, New York",60.0,100.0,37.5,False,False

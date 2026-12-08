@@ -1,0 +1,28 @@
+label,month,bad_days
+"Chicago, Illinois",2025-06,14
+"Denver, Colorado",2025-06,16
+"Houston, Texas",2025-06,15
+"Los Angeles, California",2025-06,4
+"New York, New York",2025-06,14
+"Phoenix, Arizona",2025-06,28
+"Salt Lake City, Utah",2025-06,20
+"Seattle, Washington",2025-06,0
+"Syracuse, New York",2025-06,3
+"Chicago, Illinois",2025-07,16
+"Denver, Colorado",2025-07,27
+"Houston, Texas",2025-07,19
+"Los Angeles, California",2025-07,4
+"New York, New York",2025-07,20
+"Phoenix, Arizona",2025-07,31
+"Salt Lake City, Utah",2025-07,29
+"Seattle, Washington",2025-07,1
+"Syracuse, New York",2025-07,4
+"Chicago, Illinois",2025-08,11
+"Denver, Colorado",2025-08,20
+"Houston, Texas",2025-08,28
+"Los Angeles, California",2025-08,21
+"New York, New York",2025-08,11
+"Phoenix, Arizona",2025-08,31
+"Salt Lake City, Utah",2025-08,22
+"Seattle, Washington",2025-08,2
+"Syracuse, New York",2025-08,9
