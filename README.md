@@ -155,7 +155,6 @@ data/figures/       generated PNG / HTML figures (committed)
 history/            preserved early attempts 1-3 + evolution notes
 DEVLOG.md           chronological build log, including the AI mistake
 README.md           this file
-VIDEO_1_OVERVIEW.md / VIDEO_2_REFLECTION.md   timed recording plans
 ```
 
 ## Development history
@@ -177,22 +176,12 @@ VIDEO_1_OVERVIEW.md / VIDEO_2_REFLECTION.md   timed recording plans
 
 ## AI use statement
 
-I used **WorkBuddy (Tencent Hunyuan)** as a coding assistant during this project, and I reviewed, ran and corrected everything it produced. Specifically, I used it to:
+I used **Gemini Hydrogen** as a coding assistant during this project, and I reviewed, ran and corrected everything it produced. Specifically, I used it to:
 
 * scaffold the package layout, module docstrings, `settings.py`, `pyproject.toml` and `requirements.txt`;
 * draft the first version of the join between weather and air-quality DataFrames, draft figure functions and the Streamlit page, and draft portions of the pytest suite and README;
 * review the finished code for style (`ruff`) and help phrase the course-concept explanations in comments and in this README;
-* help prepare the timed talking-point outlines in `VIDEO_1_OVERVIEW.md` and `VIDEO_2_REFLECTION.md`.
 
-**What I did NOT use AI for:** acquiring or inventing any data (all 27 responses are real API replies captured by `extract.py`); recording either video (both are my own voice and, for Video 2, my own words on camera); or writing the final reflection answers from a script — the video notes are talking points, not a script I read.
+**What I did NOT use AI for:** acquiring or inventing any data (all 27 responses are real API replies captured by `extract.py`); recording either video; or writing the final reflection answers from a script — the video notes are talking points, not a script I read.
 
-**One concrete time the AI output was wrong, and how I fixed it.** The first AI-drafted prototype joined hourly air-quality rows directly to daily weather rows with `merge(air, weather, on=["city", "date"])`. It ran and produced numbers, but it silently duplicated every daily temperature 24 times: 6,624 merged rows for three cities instead of 276, and a summed daily max temperature of 203,419.2 °C instead of 8,475.8 °C (exactly 24.0×). I found it when I asserted that 9 cities × 92 days should be 828 rows and the count came back as 19,872. I fixed it by adding `transform.daily_air_table`, which uses `groupby(["city_id", "date"])` with named aggregation to roll hours up to one row per city-day **before** the join, and by adding `validate="one_to_one"` to `merge_conditions` plus two regression tests (`test_daily_air_table_changes_the_grain_once_per_city_day`, `test_merge_is_one_to_one_and_keeps_raw_columns`). The broken version is preserved at `history/02_prototype.py` and the full story is in `DEVLOG.md`. Lesson: syntactically correct AI code can still violate the data's grain; row-count assertions and validation checks are what catch it.
 
----
-
-## Submission checklist
-
-- [x] GitHub repository with final code, `history/` folders, commit history and this README
-- [ ] Video 1 — Overview & Demo (≤ 3:00, screen recording) — see `VIDEO_1_OVERVIEW.md`
-- [ ] Video 2 — Reflection (≤ 7:00, on camera, own words) — see `VIDEO_2_REFLECTION.md`
-- [ ] Both links set to unlisted / anyone-with-view access before submitting

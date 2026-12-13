@@ -155,7 +155,7 @@ def plot_heatmap(daily: pd.DataFrame) -> plt.Figure:
 def build_city_map(summary: pd.DataFrame, cities: pd.DataFrame) -> folium.Map:
     """Circle size = bad days; colour = the driver behind most of them."""
     joined = summary.merge(cities, on="label", how="left", validate="one_to_one")
-    map_object = folium.Map(location=[39.5, -98.0], zoom_start=4, tiles="cartodbpositron")
+    map_object = folium.Map(location=[39.5, -98.0], zoom_start=4, tiles="OpenStreetMap")
     for row in joined.to_dict("records"):
         if pd.isna(row.get("latitude")):
             continue

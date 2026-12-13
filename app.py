@@ -141,7 +141,12 @@ with daily_tab:
     shown = filtered[filtered["label"] == city][
         ["date", "aqi_max", "temp_max_c", "guidance", "driver", "hours_unhealthy"]
     ]
-    st.dataframe(shown.sort_values("date", ascending=False), hide_index=True, height=280)
+    st.dataframe(
+        shown.sort_values("date", ascending=False),
+        hide_index=True,
+        height=280,
+        column_config={"date": st.column_config.DateColumn("date", format="YYYY-MM-DD")},
+    )
 
 with when_tab:
     heatmap = charts.plot_heatmap(daily)

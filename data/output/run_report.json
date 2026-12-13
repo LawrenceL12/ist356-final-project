@@ -1,6 +1,6 @@
 {
   "project": "aircast",
-  "generated_at_utc": "2026-12-08T04:21:11+00:00",
+  "generated_at_utc": "2026-12-13T08:30:09+00:00",
   "date_window": {
     "start": "2025-06-01",
     "end": "2025-08-31",
@@ -24,7 +24,7 @@
   },
   "acquisition": {
     "mode": "cache-first",
-    "offline": true,
+    "offline": false,
     "live_requests": 0,
     "cached_responses": 27
   },
